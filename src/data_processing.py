@@ -341,3 +341,4 @@
 # Update: Improve README example (2026-11-20 21:25:43 UTC)
 # Update: Small doc update (2026-12-04 21:33:44 UTC)
 # Update: Fix typo in code comment (2026-12-05 21:24:44 UTC)
+# Update: Improve example usage (2026-12-09 00:14:17 UTC)
