@@ -364,3 +364,4 @@
 # Update: Improve example usage (2026-11-27 22:14:01 UTC)
 # Update: Improve example usage (2026-12-03 15:59:44 UTC)
 # Update: Add test note (2026-12-06 21:25:52 UTC)
+# Update: Refactor comment for clarity (2026-12-10 04:25:59 UTC)
